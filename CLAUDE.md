@@ -90,6 +90,7 @@ When acting as an AI agent:
 - Prefer incremental refactors
 - Respect existing folder structure
 - Explain architectural decisions clearly
+- **Always use Context7 MCP** to fetch up-to-date documentation when answering questions about packages, APIs, or libraries (Flutter, Dart, NestJS, TypeORM, PostgreSQL, Docker, etc.)
 
 ---
 
